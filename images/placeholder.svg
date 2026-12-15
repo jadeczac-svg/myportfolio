@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Photo à ajouter">
+  <rect width="320" height="320" fill="#FFF8EE"/>
+  <circle cx="160" cy="125" r="58" fill="#7C4DFF"/>
+  <path d="M40 320c0-78 54-120 120-120s120 42 120 120z" fill="#FF5A5F"/>
+  <circle cx="250" cy="60" r="22" fill="#FFC93C"/>
+  <circle cx="60" cy="90" r="14" fill="#12C2B0"/>
+</svg>
