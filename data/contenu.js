@@ -19,7 +19,7 @@ const CONTENU = {
   structure: "France 24",              // où tu travailles (laisse "" si inutile)
 
   // Bandeau jaune facultatif en haut de page (ex : "Je recherche une alternance en Master 2"). "" = pas de bandeau
-  annonce: "En recherche de stage pour Mars 2027",
+  annonce: "",
 
   // Bouton « Télécharger mon CV » : mets ton PDF dans le dossier du site et écris son nom ici (ex : "cv.pdf"). "" = pas de bouton
   cv: "images/cv.pdf",
