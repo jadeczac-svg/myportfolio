@@ -526,22 +526,13 @@ const CONTENU = {
       }
     ]
   },
-  /* --- Vidéos documentaires · projets personnels --- */
+  /* --- Projets personnels --- */
   documentaire: {
-    titre: "Récits et documentaire",
+    titre: "Récits",
     menu: "Projets personnels",
     intro: "Mes projets personnels : des histoires singulières, des expériences humaines et des récits racontés en images.",
     affichageInitial: 6,
     items: [
-      {
-        titre: "Mamie Geneviève, par ceux qui l'aiment",
-        date: "2025-10-13",
-        media: "Projet personnel",
-        description: "À l'occasion des 80 ans de ma grand-mère, j'ai souhaité pousser le projet du classique diaporama photo plus loin : plus que montrer le passé, il fallait le raconter. Sans aucune expérience du format, simplement le besoin de partager, créer une capsule temporelle et, à notre façon, se dire  « Je t'aime ». ",
-        image: "images/articles/mamie.jpg.png",
-        lien: "https://youtu.be/W2N0jOpmiEA?si=bgH6gF01qlsGVPTl",
-        abonnes: false
-      },
 {
         titre: "Al-Quds",
         date: "2024-07-16",
