@@ -22,7 +22,7 @@ const CONTENU = {
   annonce: "",
 
   // Bouton « Télécharger mon CV » : mets ton PDF dans le dossier du site et écris son nom ici (ex : "cv.pdf"). "" = pas de bouton
-  cv: "images/cv.pdf",
+  cv: "images/CV_Jade_Cayzac.pdf",
 
   // Ta photo : mets ton fichier dans le dossier "images" et indique son nom ici
   photo: "images/jade.jpg",
